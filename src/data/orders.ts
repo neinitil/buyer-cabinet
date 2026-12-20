@@ -157,7 +157,7 @@ export const ORDER_SCENARIOS: OrderData[] = [
     invoice: {
       number: 'DEMO-853933',
       filename: 'invoice-demo.pdf',
-      url: '/materials/invoice-demo.pdf',
+      url: `${import.meta.env.BASE_URL}materials/invoice-demo.pdf`,
       isTraining: true,
       note: 'Учебный счёт. Не для реальных платежей.',
       available: false,
@@ -191,7 +191,7 @@ export const ORDER_SCENARIOS: OrderData[] = [
     invoice: {
       number: 'DEMO-853933',
       filename: 'invoice-demo.pdf',
-      url: '/materials/invoice-demo.pdf',
+      url: `${import.meta.env.BASE_URL}materials/invoice-demo.pdf`,
       isTraining: true,
       note: 'Учебный счёт. Не для реальных платежей.',
       available: true,
@@ -218,7 +218,7 @@ export const ORDER_SCENARIOS: OrderData[] = [
     invoice: {
       number: 'DEMO-853933',
       filename: 'invoice-demo.pdf',
-      url: '/materials/invoice-demo.pdf',
+      url: `${import.meta.env.BASE_URL}materials/invoice-demo.pdf`,
       isTraining: true,
       note: 'Учебный счёт. Не для реальных платежей.',
       available: true,
@@ -256,7 +256,7 @@ export const ORDER_SCENARIOS: OrderData[] = [
     invoice: {
       number: 'DEMO-853933',
       filename: 'invoice-demo.pdf',
-      url: '/materials/invoice-demo.pdf',
+      url: `${import.meta.env.BASE_URL}materials/invoice-demo.pdf`,
       isTraining: true,
       note: 'Учебный счёт. Не для реальных платежей.',
       available: true,

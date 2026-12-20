@@ -69,12 +69,28 @@ npm run preview
 
 ---
 
-## 4. Воспроизводимые шаги публикации на хостинг (Vercel)
+## 4. Воспроизводимые шаги публикации на хостинг (GitHub Pages)
 
-1. Загрузить код проекта в публичный репозиторий на **GitHub** (включая файл `public/materials/invoice-demo.pdf`).
-2. Перейти на [vercel.com](https://vercel.com), авторизоваться через GitHub и нажать **Add New → Project**.
-3. Выбрать репозиторий проекта. Vercel автоматически определит фреймворк **Vite** (`Build Command: npm run build`, `Output Directory: dist`).
-4. Нажать **Deploy**. Через ~30 секунд приложение станет доступно по прямой публичной HTTPS-ссылке без авторизации.
+Проект публикуется как статическое приложение на **GitHub Pages** с помощью пакета `gh-pages` (доступен по прямой HTTPS-ссылке без авторизации и VPN).
+
+1. Установить инструмент публикации:
+   ```bash
+   npm install -D gh-pages
+   ```
+2. В `vite.config.ts` указать базовый путь репозитория:
+   ```ts
+   base: '/buyer-cabinet/'
+   ```
+3. В `package.json` добавить скрипт деплоя:
+   ```json
+   "deploy": "gh-pages -d dist"
+   ```
+4. Собрать production-бандл и опубликовать папку `dist` в ветку `gh-pages`:
+   ```bash
+   npm run build
+   npm run deploy
+   ```
+5. В настройках репозитория на GitHub (**Settings → Pages**) выбрать источником ветку `gh-pages` и корневую папку `/ (root)`. Через 1–2 минуты приложение становится доступно по адресу `https://github.io`.
 
 ---
 
